@@ -1,167 +1,185 @@
-\<!-- ═══════════════ HERO SECTION ═══════════════ -->
+ <div align="center">
 
-\<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B1A,40:312E81,100:7C3AED&height=210&section=header&text=SAYANTANI%20MANDAL&fontSize=45&fontColor=FFFFFF&fontAlignY=38&desc=DATA%20SCIENCE%20%7C%20AI%2FML%20%7C%20DEVELOPER&descAlignY=60&descSize=16" width="100%"/>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:6366F1&height=200&section=header&text=Sayantani%20Mandal&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Aspiring%20Data%20Scientist%20%7C%20AI%2FML%20Enthusiast&descAlignY=60&descSize=17](https://capsule-render.vercel.app/api?type=waving\&color=0:0F172A,50:312E81,100:6366F1\&height=200\&section=header\&text=Sayantani%20Mandal\&fontSize=48\&fontColor=ffffff\&fontAlignY=38\&desc=Aspiring%20Data%20Scientist%20%7C%20AI%2FML%20Enthusiast\&descAlignY=60\&descSize=17)" width="100%"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=650&lines=Hello%2C+World!+%F0%9F%91%8B;Aspiring+Data+Scientist;Exploring+AI+%26+Machine+Learning;Building+Projects+That+Matter;Learn.+Build.+Experiment.+Repeat." alt="Typing animation"/>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Hello%2C+World!+%F0%9F%91%8B;Exploring+the+World+of+Data+Science;Building+with+Python+%26+Machine+Learning;Turning+Ideas+into+Real+Projects;Always+Learning.+Always+Building](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=21\&duration=3000\&pause=1000\&color=A78BFA\&center=true\&vCenter=true\&width=650\&lines=Hello%2C+World!+%F0%9F%91%8B;Exploring+the+World+of+Data+Science;Building+with+Python+%26+Machine+Learning;Turning+Ideas+into+Real+Projects;Always+Learning.+Always+Building)." alt="Typing SVG"/>
+<br/>
 
-\<br/>
+<a href="https://github.com/sayantanimandal07-pixel">
+<img src="https://komarev.com/ghpvc/?username=sayantanimandal07-pixel&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS"/>
+</a>
+<a href="https://github.com/sayantanimandal07-pixel?tab=followers">
+<img src="https://img.shields.io/github/followers/sayantanimandal07-pixel?style=for-the-badge&color=6366F1&label=FOLLOWERS"/>
+</a>
 
-\<a href="[https://github.com/sayantanimandal07-pixel](https://github.com/sayantanimandal07-pixel)">
-\<img src="[https://komarev.com/ghpvc/?username=sayantanimandal07-pixel&style=for-the-badge&color=6366f1&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=sayantanimandal07-pixel\&style=for-the-badge\&color=6366f1\&label=PROFILE+VIEWS)"/>
-\</a>
+<br/><br/>
 
-\<a href="[https://github.com/sayantanimandal07-pixel?tab=followers](https://github.com/sayantanimandal07-pixel?tab=followers)">
-\<img src="[https://img.shields.io/github/followers/sayantanimandal07-pixel?style=for-the-badge&color=8b5cf6&label=FOLLOWERS](https://img.shields.io/github/followers/sayantanimandal07-pixel?style=for-the-badge\&color=8b5cf6\&label=FOLLOWERS)"/>
-\</a>
+**Curious mind. Creative ideas. Continuous learning.**
 
-\</div>
+</div>
 
 ---
 
-## 🌌 About Me
+## 🌌 ABOUT ME
+
+Hey! I'm **Sayantani**, a Computer Science Engineering student specializing in Data Science.
+
+I'm passionate about exploring technology, working with data, and building practical projects that solve real-world problems.
 
 ```python
-class Sayantani:
-    def __init__(self):
-        self.name = "Sayantani Mandal"
-        self.role = "Aspiring Data Scientist"
-        self.education = "B.Tech CSE (Data Science)"
-        self.interests = [
-            "Artificial Intelligence",
-            "Machine Learning",
-            "Computer Vision",
-            "Data Analytics"
-        ]
-        self.currently_learning = [
-            "Machine Learning",
-            "DSA with Python",
-            "Generative AI"
-        ]
-        self.current_project = "RepoPulse"
+class Developer:
+    name = "Sayantani Mandal"
+    education = "B.Tech CSE - Data Science"
+    interests = ["AI", "Machine Learning",
+                 "Computer Vision", "Data Analytics"]
+    languages = ["Python", "C", "SQL"]
+    currently_learning = ["Machine Learning", "DSA", "GenAI"]
+    current_project = "RepoPulse"
 
     def motto(self):
-        return "Learn. Build. Experiment. Repeat."
+        return "Turning curiosity into creation."
 
-me = Sayantani()
+me = Developer()
 ```
 
-- 🎓 Computer Science Engineering student specializing in Data Science.
-- 🧠 Fascinated by the intersection of AI, technology and real-world problem solving.
-- 🔭 Currently building **RepoPulse – Developer Intelligence Platform**.
-- 🌱 Exploring Machine Learning, Computer Vision and Generative AI.
-- 💻 Practicing Data Structures & Algorithms using Python.
-- 🚀 Interested in meaningful projects, innovation and collaborative learning.
+- 🎓 Pursuing Computer Science Engineering (Data Science).
+- 🔭 Building **RepoPulse – Developer Intelligence Platform**.
+- 🌱 Learning Machine Learning and Data Structures & Algorithms.
+- 🧠 Interested in Computer Vision, AI and Generative AI.
+- 💡 Enjoy exploring innovative ideas and experimenting with technology.
+- 🤝 Open to learning, networking and collaborating on interesting projects.
 
 ---
 
-## ⚡ Tech Stack & Tools
+## ⚡ TECHNOLOGY UNIVERSE
 
-### 💻 Programming Languages
+<div align="center">
 
-\<p> \<img src="[https://skillicons.dev/icons?i=python,c,mysql](https://skillicons.dev/icons?i=python,c,mysql)" /> \</p>
+### Programming Languages
 
-### 🌐 Web Development
+<img src="https://skillicons.dev/icons?i=python,c,mysql&theme=dark" />
 
-\<p> \<img src="[https://skillicons.dev/icons?i=html,css,js,react,nodejs,express](https://skillicons.dev/icons?i=html,css,js,react,nodejs,express)" /> \</p>
+### Web Development
 
-### 📊 Data Science & Machine Learning
+<img src="https://skillicons.dev/icons?i=html,css,js,react,vite,nodejs,express&theme=dark" />
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=numpy,pandas,sklearn,matplotlib](https://skillicons.dev/icons?i=numpy,pandas,sklearn,matplotlib)" />
-\</p>
+### Database & Tools
 
-### 🛠️ Developer Tools
+<img src="https://skillicons.dev/icons?i=mongodb,git,github,vscode&theme=dark" />
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,mongodb](https://skillicons.dev/icons?i=git,github,vscode,mongodb)" />
-\</p>
+</div>
+
+**Currently exploring:** Machine Learning · NumPy · Pandas · Scikit-learn · Computer Vision
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 FEATURED PROJECTS
 
-\<table> \<tr> \<td width="50%"> \<h3 align="center">🔍 RepoPulse\</h3> \<div align="center"> \<a href="[https://github.com/sayantanimandal07-pixel/RepoPulse](https://github.com/sayantanimandal07-pixel/RepoPulse)"> \<img src="[https://img.shields.io/badge/VIEW%20PROJECT-6366f1?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW%20PROJECT-6366f1?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a> \<p>A Developer Intelligence Platform that analyzes GitHub profiles, repositories, programming languages and developer activity.\</p> \<p>\<strong>React • Node.js • Express • MongoDB • GitHub API\</strong>\</p> \</div> \</td> \<td width="50%"> \<h3 align="center">📈 Stock Portfolio Tracker\</h3> \<div align="center"> \<img src="[https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/> \<p>A Python project focused on tracking stock investments and managing portfolio information.\</p> \<p>\<strong>Python\</strong>\</p> \</div> \</td> \</tr> \</table>
+<div align="center">
 
----
+<a href="https://github.com/sayantanimandal07-pixel/RepoPulse">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=sayantanimandal07-pixel&repo=RepoPulse&theme=tokyonight&hide_border=true&bg_color=0D1117" width="80%"/>
+</a>
 
-## 📊 GitHub Analytics
+</div>
 
-\<div align="center">
+### 🔍 RepoPulse — Developer Intelligence Platform
 
-\<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=sayantanimandal07-pixel&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=FFFFFF](https://github-readme-stats.vercel.app/api?username=sayantanimandal07-pixel\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=A78BFA\&icon_color=8B5CF6\&text_color=FFFFFF)"/>
+A full-stack platform that analyzes GitHub profiles and repositories, providing insights into developer activity, repository statistics, programming languages, project health and recommendations.
 
-\<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sayantanimandal07-pixel&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=sayantanimandal07-pixel\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=A78BFA\&text_color=FFFFFF)"/>
+**Tech Stack:** React · Vite · Node.js · Express · MongoDB · GitHub API
 
-\<br/>
-
-\<img src="[https://streak-stats.demolab.com?user=sayantanimandal07-pixel&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=F472B6&currStreakLabel=A78BFA](https://streak-stats.demolab.com?user=sayantanimandal07-pixel\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=A78BFA\&fire=F472B6\&currStreakLabel=A78BFA)" width="75%"/>
-
-\</div>
+[Explore RepoPulse →](https://github.com/sayantanimandal07-pixel/RepoPulse)
 
 ---
 
-## 🏆 GitHub Achievements
+## 📊 GITHUB ANALYTICS
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://github-profile-trophy.vercel.app/?username=sayantanimandal07-pixel&theme=discord&no-frame=true&no-bg=true&margin-w=8&row=1](https://github-profile-trophy.vercel.app/?username=sayantanimandal07-pixel\&theme=discord\&no-frame=true\&no-bg=true\&margin-w=8\&row=1)" width="100%"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sayantanimandal07-pixel&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=E2E8F0&rank_icon=github"/>
 
-\</div>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sayantanimandal07-pixel&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=E2E8F0&langs_count=8"/>
 
----
+<br/><br/>
 
-## 📈 Contribution Activity
+<img width="70%" src="https://streak-stats.demolab.com?user=sayantanimandal07-pixel&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=F472B6&currStreakLabel=A78BFA"/>
 
-\<div align="center">
-
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=sayantanimandal07-pixel&bg_color=0d1117&color=a78bfa&line=8b5cf6&point=ffffff&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=sayantanimandal07-pixel\&bg_color=0d1117\&color=a78bfa\&line=8b5cf6\&point=ffffff\&area=true\&hide_border=true)" width="100%"/>
-
-\</div>
+</div>
 
 ---
 
-## 🐍 Watch My Contributions Get Eaten!
+## 🏆 GITHUB TROPHIES
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://raw.githubusercontent.com/sayantanimandal07-pixel/sayantanimandal07-pixel/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/sayantanimandal07-pixel/sayantanimandal07-pixel/output/github-contribution-grid-snake-dark.svg)" alt="Contribution Snake Animation"/>
+<img src="https://github-profile-trophy.vercel.app/?username=sayantanimandal07-pixel&theme=discord&no-frame=true&no-bg=true&margin-w=8&column=4" width="100%"/>
 
-\</div>
-
----
-
-## 🌱 Current Learning Journey
-
-| Area             | Focus                         |
-| ---------------- | ----------------------------- |
-| Python           | Problem solving & DSA         |
-| Machine Learning | Algorithms & model building   |
-| Data Science     | Data analysis & visualization |
-| Computer Vision  | Image processing & AI         |
-| Generative AI    | Exploring LLMs & applications |
+</div>
 
 ---
 
-## 🤝 Let's Connect & Collaborate!
+## 📈 CONTRIBUTION ACTIVITY
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/sayantanimandal07-pixel](https://github.com/sayantanimandal07-pixel)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sayantanimandal07-pixel&bg_color=0D1117&color=A78BFA&line=8B5CF6&point=FFFFFF&area=true&hide_border=true&custom_title=My%20Contribution%20Journey" width="100%"/>
 
-\<!-- Add your LinkedIn URL below -->
+</div>
 
-\<a href="YOUR_LINKEDIN_URL">
-\<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
-\</a>
+---
 
-\<br/>\<br/>
+## 🐍 CONTRIBUTION SNAKE
 
-💜 Open to learning, collaborating and building interesting things!
+<div align="center">
 
-### ✨ "Great things are built one experiment at a time."
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sayantanimandal07-pixel/sayantanimandal07-pixel/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sayantanimandal07-pixel/sayantanimandal07-pixel/output/github-contribution-grid-snake.svg"/>
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/sayantanimandal07-pixel/sayantanimandal07-pixel/output/github-contribution-grid-snake.svg" width="100%"/>
+</picture>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,50:312E81,100:0F172A&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:6366F1,50:312E81,100:0F172A\&height=110\&section=footer)" width="100%"/>
+</div>
 
-\</div>
+---
+
+## 🌱 CURRENT LEARNING JOURNEY
+
+| Domain | Exploring |
+|:---|:---|
+| Programming | Python & C |
+| DSA | Problem solving with Python |
+| Machine Learning | Algorithms & model building |
+| Data Science | Data analysis & visualization |
+| Computer Vision | Image processing & AI |
+| Generative AI | LLMs & AI applications |
+
+---
+
+## 💜 A LITTLE MORE ABOUT ME
+
+- 🎯 Goal: Become a skilled Data Scientist and AI/ML developer.
+- 🧩 Interest: Turning complex problems into practical solutions.
+- 🌍 Belief: Learning never stops.
+- ⚡ Fun fact: I love exploring new ideas and building things from scratch.
+
+---
+
+## 🤝 LET'S CONNECT
+
+<div align="center">
+
+<a href="https://github.com/sayantanimandal07-pixel">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+**Have an interesting idea? Let's build something meaningful together!**
+
+### ✨ "Dream in data. Think in algorithms. Build with purpose."
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:312E81,100:080B1A&height=120&section=footer" width="100%"/>
+
+</div>
