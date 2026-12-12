@@ -1,116 +1,144 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B1A,40:312E81,100:7C3AED&height=210&section=header&text=SAYANTANI%20MANDAL&fontSize=45&fontColor=FFFFFF&fontAlignY=38&desc=DATA%20SCIENCE%20%7C%20AI%2FML%20%7C%20DEVELOPER&descAlignY=60&descSize=16" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B1A,40:312E81,100:9333EA&height=220&section=header&text=Sayantani%20Mandal&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=✿%20Data%20Science%20%7C%20AI%2FML%20%7C%20Developer%20✿&descAlignY=60&descSize=17" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=650&lines=Hello%2C+World!+%F0%9F%91%8B;Aspiring+Data+Scientist;Exploring+AI+%26+Machine+Learning;Building+Projects+That+Matter;Learn.+Build.+Experiment.+Repeat." alt="Typing animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=900&color=C4B5FD&center=true&vCenter=true&width=650&lines=Hello%2C+World!+%F0%9F%8C%B8;Aspiring+Data+Scientist;Exploring+AI+%26+Machine+Learning;Building+Projects+That+Matter;Growing+One+Commit+At+A+Time+%E2%9C%A8"/>
 
 <br/>
 
-<a href="https://github.com/sayantanimandal07-pixel">
-<img src="https://komarev.com/ghpvc/?username=sayantanimandal07-pixel&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS"/>
-</a>
+<img src="https://komarev.com/ghpvc/?username=sayantanimandal07-pixel&style=for-the-badge&color=9333EA&label=PROFILE+VISITORS"/>
+
 <a href="https://github.com/sayantanimandal07-pixel?tab=followers">
-<img src="https://img.shields.io/github/followers/sayantanimandal07-pixel?style=for-the-badge&color=6366F1&label=FOLLOWERS"/>
+<img src="https://img.shields.io/github/followers/sayantanimandal07-pixel?style=for-the-badge&color=7C3AED&label=FOLLOWERS"/>
 </a>
 
 <br/><br/>
 
-**Curious mind. Creative ideas. Continuous learning.**
+🌸 ✦ 🪻 ✦ 🌷 ✦ 🌸
+
+**A curious mind with a passion for technology and creativity.**
+
+🌸 ✦ 🪻 ✦ 🌷 ✦ 🌸
 
 </div>
 
 ---
 
-## 🌌 ABOUT ME
+## 🌷 A LITTLE ABOUT ME
 
 Hey! I'm **Sayantani**, a Computer Science Engineering student specializing in Data Science.
 
-I'm passionate about exploring technology, working with data, and building practical projects that solve real-world problems.
+I love exploring the world of technology, experimenting with new ideas, and building projects that combine creativity with problem-solving.
 
 ```python
-class Developer:
+class Sayantani:
     name = "Sayantani Mandal"
     education = "B.Tech CSE - Data Science"
-    interests = ["AI", "Machine Learning",
-                 "Computer Vision", "Data Analytics"]
-    languages = ["Python", "C", "SQL"]
-    currently_learning = ["Machine Learning", "DSA", "GenAI"]
+
+    interests = [
+        "Artificial Intelligence",
+        "Machine Learning",
+        "Computer Vision",
+        "Data Analytics"
+    ]
+
+    currently_learning = [
+        "Machine Learning",
+        "DSA with Python",
+        "Generative AI"
+    ]
+
     current_project = "RepoPulse"
 
-    def motto(self):
-        return "Turning curiosity into creation."
-
-me = Developer()
+    motto = "Dream. Explore. Build. Repeat. 🌸"
 ```
 
-- 🎓 Pursuing Computer Science Engineering (Data Science).
+- 🎓 Computer Science Engineering student.
 - 🔭 Building **RepoPulse – Developer Intelligence Platform**.
-- 🌱 Learning Machine Learning and Data Structures & Algorithms.
-- 🧠 Interested in Computer Vision, AI and Generative AI.
-- 💡 Enjoy exploring innovative ideas and experimenting with technology.
-- 🤝 Open to learning, networking and collaborating on interesting projects.
+- 🌱 Exploring Machine Learning and Computer Vision.
+- 💻 Practicing DSA using Python.
+- 🧠 Interested in AI, Data Science and innovative technologies.
+- 🤝 Always excited to learn and collaborate.
 
 ---
 
-## ⚡ TECHNOLOGY UNIVERSE
+## 🪻 MY TECH TOOLKIT
 
 <div align="center">
 
-### Programming Languages
+**Programming Languages**
 
-<img src="https://skillicons.dev/icons?i=python,c,mysql&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,c,mysql&theme=dark"/>
 
-### Web Development
+**Web Development**
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,vite,nodejs,express&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css,js,react,vite,nodejs,express&theme=dark"/>
 
-### Database & Tools
+**Database & Developer Tools**
 
-<img src="https://skillicons.dev/icons?i=mongodb,git,github,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=mongodb,git,github,vscode&theme=dark"/>
 
 </div>
 
-**Currently exploring:** Machine Learning · NumPy · Pandas · Scikit-learn · Computer Vision
+**Currently exploring:** NumPy · Pandas · Scikit-learn · Machine Learning · Computer Vision
 
 ---
 
-## 🚀 FEATURED PROJECTS
+## 🌸 PROJECT GARDEN
 
 <div align="center">
 
 <a href="https://github.com/sayantanimandal07-pixel/RepoPulse">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=sayantanimandal07-pixel&repo=RepoPulse&theme=tokyonight&hide_border=true&bg_color=0D1117" width="80%"/>
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=sayantanimandal07-pixel&repo=RepoPulse&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
 </a>
 
 </div>
 
-### 🔍 RepoPulse — Developer Intelligence Platform
+### 🔍 RepoPulse – Developer Intelligence Platform
 
-A full-stack platform that analyzes GitHub profiles and repositories, providing insights into developer activity, repository statistics, programming languages, project health and recommendations.
+A full-stack developer intelligence platform that analyzes GitHub profiles and repositories, providing insights into repository statistics, programming languages, developer activity, project health and recommendations.
 
-**Tech Stack:** React · Vite · Node.js · Express · MongoDB · GitHub API
+**Built with:** React · Vite · Node.js · Express · MongoDB · GitHub API
 
-[Explore RepoPulse →](https://github.com/sayantanimandal07-pixel/RepoPulse)
+[🌐 Explore RepoPulse](https://github.com/sayantanimandal07-pixel/RepoPulse)
 
 ---
 
-## 📊 GITHUB ANALYTICS
+## 💜 MY GITHUB COMMIT DASHBOARD
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sayantanimandal07-pixel&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=E2E8F0&rank_icon=github"/>
+### ✨ My Coding Journey
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sayantanimandal07-pixel&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=E2E8F0&langs_count=8"/>
+<img src="https://github-readme-stats.vercel.app/api?username=sayantanimandal07-pixel&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=C4B5FD&icon_color=A78BFA&text_color=E2E8F0&rank_icon=github" width="100%"/>
 
-<br/><br/>
+<br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=sayantanimandal07-pixel&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=F472B6&currStreakLabel=A78BFA"/>
+### 🌷 Language Distribution
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sayantanimandal07-pixel&layout=donut&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=C4B5FD" width="65%"/>
+
+<br/>
+
+### 🔥 Contribution Streak
+
+<img src="https://streak-stats.demolab.com?user=sayantanimandal07-pixel&theme=tokyonight&hide_border=true&background=0D1117&ring=C4B5FD&fire=F472B6&currStreakLabel=C4B5FD" width="100%"/>
 
 </div>
 
 ---
 
-## 🏆 GITHUB TROPHIES
+## 📅 MY CONTRIBUTION CALENDAR
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sayantanimandal07-pixel&bg_color=0D1117&color=C4B5FD&line=A78BFA&point=FFFFFF&area=true&hide_border=true&custom_title=My%20GitHub%20Contribution%20Journey" width="100%"/>
+
+</div>
+
+---
+
+## 🏆 ACHIEVEMENTS & TROPHIES
 
 <div align="center">
 
@@ -120,53 +148,45 @@ A full-stack platform that analyzes GitHub profiles and repositories, providing 
 
 ---
 
-## 📈 CONTRIBUTION ACTIVITY
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sayantanimandal07-pixel&bg_color=0D1117&color=A78BFA&line=8B5CF6&point=FFFFFF&area=true&hide_border=true&custom_title=My%20Contribution%20Journey" width="100%"/>
-
-</div>
-
----
-
-## 🐍 CONTRIBUTION SNAKE
+## 🐍 MY CONTRIBUTION SNAKE
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sayantanimandal07-pixel/sayantanimandal07-pixel/output/github-contribution-grid-snake-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sayantanimandal07-pixel/sayantanimandal07-pixel/output/github-contribution-grid-snake.svg"/>
-  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/sayantanimandal07-pixel/sayantanimandal07-pixel/output/github-contribution-grid-snake.svg" width="100%"/>
+  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/sayantanimandal07-pixel/sayantanimandal07-pixel/output/github-contribution-grid-snake.svg" width="100%"/>
 </picture>
 
 </div>
 
 ---
 
-## 🌱 CURRENT LEARNING JOURNEY
+## 🌱 CURRENTLY GROWING
 
-| Domain | Exploring |
+| Learning Area | My Focus |
 |:---|:---|
-| Programming | Python & C |
-| DSA | Problem solving with Python |
-| Machine Learning | Algorithms & model building |
-| Data Science | Data analysis & visualization |
-| Computer Vision | Image processing & AI |
-| Generative AI | LLMs & AI applications |
+| Python | Problem solving and DSA |
+| Machine Learning | Algorithms and model building |
+| Data Science | Analysis and visualization |
+| Computer Vision | Image processing and AI |
+| Generative AI | LLMs and applications |
 
 ---
 
-## 💜 A LITTLE MORE ABOUT ME
+## 🌙 BEYOND THE CODE
 
-- 🎯 Goal: Become a skilled Data Scientist and AI/ML developer.
-- 🧩 Interest: Turning complex problems into practical solutions.
-- 🌍 Belief: Learning never stops.
-- ⚡ Fun fact: I love exploring new ideas and building things from scratch.
+🌸 Creative thinking
+
+🪻 Exploring new technologies
+
+🌷 Turning ideas into projects
+
+✨ Learning something new every day
 
 ---
 
-## 🤝 LET'S CONNECT
+## 💌 LET'S CONNECT
 
 <div align="center">
 
@@ -176,10 +196,12 @@ A full-stack platform that analyzes GitHub profiles and repositories, providing 
 
 <br/><br/>
 
-**Have an interesting idea? Let's build something meaningful together!**
+**Let's connect, exchange ideas and build something meaningful!**
 
-### ✨ "Dream in data. Think in algorithms. Build with purpose."
+🌸 ✦ 🪻 ✦ 🌷 ✦ 🌸
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:312E81,100:080B1A&height=120&section=footer" width="100%"/>
+### "Bloom through learning. Grow through building."
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9333EA,50:312E81,100:080B1A&height=130&section=footer" width="100%"/>
 
 </div>
