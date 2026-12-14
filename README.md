@@ -1,20 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:080B1A,40:312E81,100:9333EA&height=240&section=header&text=Sayantani%20Mandal&fontSize=52&fontColor=FFFFFF&fontAlignY=38&animation=twinkling&desc=✿%20Data%20Science%20%7C%20AI%2FML%20%7C%20Developer%20✿&descAlignY=60&descSize=18" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:080B1A,40:312E81,100:9333EA&height=240&section=header&text=Sayantani%20Mandal&fontSize=52&fontColor=FFFFFF&fontAlignY=38&animation=twinkling&desc=Data%20Science%20%7C%20AI%2FML%20%7C%20Developer&descAlignY=60&descSize=18" width="100%" alt="header"/>
 
 <a href="https://github.com/sayantanimandal07-pixel">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=C4B5FD&center=true&vCenter=true&repeat=true&width=650&lines=Hello%2C+World!+%F0%9F%8C%B8;Aspiring+Data+Scientist+%F0%9F%93%8A;Exploring+AI+%26+Machine+Learning+%F0%9F%A4%96;Building+Projects+That+Matter+%F0%9F%9A%80;Growing+One+Commit+At+A+Time+%E2%9C%A8" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=C4B5FD&center=true&vCenter=true&repeat=true&width=650&lines=Hello%2C+World!;Aspiring+Data+Scientist;Exploring+AI+%26+Machine+Learning;Building+Projects+That+Matter;Growing+One+Commit+At+A+Time" alt="Typing SVG"/>
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=sayantanimandal07-pixel&style=for-the-badge&color=9333EA&label=PROFILE+VIEWS" alt="views"/>
-<a href="https://github.com/sayantanimandal07-pixel?tab=followers">
-<img src="https://img.shields.io/github/followers/sayantanimandal07-pixel?style=for-the-badge&color=7C3AED&label=FOLLOWERS&logo=github" alt="followers"/>
-</a>
-<a href="https://github.com/sayantanimandal07-pixel?tab=repositories">
-<img src="https://img.shields.io/github/stars/sayantanimandal07-pixel/RepoPulse?style=for-the-badge&color=A78BFA&label=REPOPULSE+STARS&logo=starship" alt="stars"/>
-</a>
+<a href="https://github.com/sayantanimandal07-pixel?tab=followers"><img src="https://img.shields.io/github/followers/sayantanimandal07-pixel?style=for-the-badge&color=7C3AED&label=FOLLOWERS&logo=github" alt="followers"/></a>
+<a href="https://github.com/sayantanimandal07-pixel?tab=repositories"><img src="https://img.shields.io/badge/PUBLIC_REPOS-13-A78BFA?style=for-the-badge&logo=github" alt="repos"/></a>
+<a href="https://github.com/sayantanimandal07-pixel/RepoPulse"><img src="https://img.shields.io/github/stars/sayantanimandal07-pixel/RepoPulse?style=for-the-badge&color=9333EA&label=REPOPULSE+STARS&logo=starship" alt="stars"/></a>
 
 <br/><br/>
 
@@ -26,7 +22,7 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:9333EA,100:312E81&height=2&section=header" width="100%" alt="divider"/>
+---
 
 ## 🌷 A Little About Me
 
@@ -43,18 +39,18 @@ class Sayantani:
     currently_learning = ["Machine Learning", "DSA with Python", "Generative AI"]
 
     current_project = "RepoPulse"
-    motto = "Dream. Explore. Build. Repeat. 🌸"
+    motto = "Dream. Explore. Build. Repeat."
 ```
 
 |  |  |
 |:--|:--|
 | 🎓 **Studying** | B.Tech CSE (Data Science) |
-| 🔭 **Building** | [RepoPulse – Developer Intelligence Platform](https://github.com/sayantanimandal07-pixel/RepoPulse) |
+| 🔭 **Building** | [RepoPulse – Developer Analytics Platform](https://github.com/sayantanimandal07-pixel/RepoPulse) |
 | 🌱 **Exploring** | Machine Learning & Computer Vision |
 | 💻 **Practicing** | DSA using Python |
 | 🤝 **Open to** | Learning, collaborating & new ideas |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:9333EA,100:312E81&height=2&section=header" width="100%" alt="divider"/>
+---
 
 ## 🪻 My Tech Toolkit
 
@@ -82,69 +78,50 @@ class Sayantani:
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:9333EA,100:312E81&height=2&section=header" width="100%" alt="divider"/>
+---
 
 ## 🌸 Project Garden
 
-<div align="center">
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<a href="https://github.com/sayantanimandal07-pixel/RepoPulse">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=sayantanimandal07-pixel&repo=RepoPulse&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=C4B5FD&icon_color=A78BFA" alt="RepoPulse"/>
-</a>
-
-</div>
-
-### 🔍 RepoPulse – Developer Intelligence Platform
-
-A full-stack platform that analyzes GitHub profiles and repositories, delivering insights into repository statistics, programming languages, developer activity, project health, and recommendations.
+### 🔍 [RepoPulse](https://github.com/sayantanimandal07-pixel/RepoPulse)
+A full-stack developer analytics platform for GitHub profile insights, activity tracking and data visualization.
 
 <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
-<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite"/>
 <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
 <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express"/>
 <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/>
-<img src="https://img.shields.io/badge/GitHub_API-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub API"/>
 
-<a href="https://github.com/sayantanimandal07-pixel/RepoPulse">
-<img src="https://img.shields.io/badge/🌐_Explore_RepoPulse-9333EA?style=for-the-badge" alt="Explore RepoPulse"/>
-</a>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:9333EA,100:312E81&height=2&section=header" width="100%" alt="divider"/>
-
-## 💜 GitHub Dashboard
-
-<div align="center">
-
-<table>
-<tr>
-<td align="center" width="50%">
-
-<img src="https://github-readme-stats.vercel.app/api?username=sayantanimandal07-pixel&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=C4B5FD&icon_color=A78BFA&text_color=E2E8F0&rank_icon=github" alt="GitHub stats"/>
+[📂 Source Code](https://github.com/sayantanimandal07-pixel/RepoPulse) &nbsp;•&nbsp; [🌐 Live Demo](https://repo-pulse-red.vercel.app)
 
 </td>
-<td align="center" width="50%">
+<td width="50%" valign="top">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sayantanimandal07-pixel&layout=donut&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=C4B5FD&text_color=E2E8F0" alt="Top languages"/>
+### 🌱 [EverBloom](https://github.com/sayantanimandal07-pixel/EverBloom)
+A gamified habit tracker where completing daily habits helps grow a virtual garden.
+
+<img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
+
+[📂 Source Code](https://github.com/sayantanimandal07-pixel/EverBloom)
 
 </td>
 </tr>
 </table>
 
-<img src="https://streak-stats.demolab.com?user=sayantanimandal07-pixel&theme=tokyonight&hide_border=true&background=0D1117&ring=C4B5FD&fire=F472B6&currStreakLabel=C4B5FD&sideLabels=C4B5FD&currStreakNum=E2E8F0&sideNums=E2E8F0&dates=A78BFA" width="100%" alt="Streak"/>
+---
 
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sayantanimandal07-pixel&bg_color=0D1117&color=C4B5FD&line=A78BFA&point=FFFFFF&area=true&hide_border=true&custom_title=My%20GitHub%20Contribution%20Journey" width="100%" alt="Activity graph"/>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:9333EA,100:312E81&height=2&section=header" width="100%" alt="divider"/>
-
-## 🏆 Trophies
+## 💜 GitHub Dashboard
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=sayantanimandal07-pixel&theme=onedark&no-frame=true&no-bg=true&margin-w=8&column=4&row=1" width="100%" alt="Trophies"/>
+<img src="https://raw.githubusercontent.com/sayantanimandal07-pixel/sayantanimandal07-pixel/main/profile-summary-card-output/tokyonight/0-profile-details.svg" width="49%" alt="Profile details"/>
+<img src="https://raw.githubusercontent.com/sayantanimandal07-pixel/sayantanimandal07-pixel/main/profile-summary-card-output/tokyonight/3-stats.svg" width="49%" alt="Stats"/>
+<img src="https://raw.githubusercontent.com/sayantanimandal07-pixel/sayantanimandal07-pixel/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="49%" alt="Repos per language"/>
+<img src="https://raw.githubusercontent.com/sayantanimandal07-pixel/sayantanimandal07-pixel/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%" alt="Most used language"/>
+<img src="https://raw.githubusercontent.com/sayantanimandal07-pixel/sayantanimandal07-pixel/main/profile-summary-card-output/tokyonight/4-productive-time.svg" width="60%" alt="Productive time"/>
 
 </div>
 
@@ -160,11 +137,11 @@ A full-stack platform that analyzes GitHub profiles and repositories, delivering
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:9333EA,100:312E81&height=2&section=header" width="100%" alt="divider"/>
+---
 
 ## 🌱 Currently Growing
 
-| Learning Area | My Focus | Status |
+| Learning Area | My Focus | Progress |
 |:--|:--|:--|
 | 🐍 Python | Problem solving and DSA | `████████░░` |
 | 🤖 Machine Learning | Algorithms and model building | `██████░░░░` |
@@ -176,16 +153,15 @@ A full-stack platform that analyzes GitHub profiles and repositories, delivering
 
 🌸 Creative thinking &nbsp;•&nbsp; 🪻 Exploring new technologies &nbsp;•&nbsp; 🌷 Turning ideas into projects &nbsp;•&nbsp; ✨ Learning something new every day
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:9333EA,100:312E81&height=2&section=header" width="100%" alt="divider"/>
+---
 
 ## 💌 Let's Connect
 
 <div align="center">
 
-<a href="https://github.com/sayantanimandal07-pixel">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-<!-- Add these once you have the links:
+<a href="https://github.com/sayantanimandal07-pixel"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://repo-pulse-red.vercel.app"><img src="https://img.shields.io/badge/RepoPulse_Live-9333EA?style=for-the-badge&logo=vercel&logoColor=white" alt="RepoPulse Live"/></a>
+<!-- Add when ready:
 <a href="https://www.linkedin.com/in/YOUR-ID"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-9333EA?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 -->
