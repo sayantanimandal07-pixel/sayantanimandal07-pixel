@@ -175,6 +175,7 @@ A gamified habit tracker where completing daily habits helps grow a virtual gard
 
 ### "Bloom through learning. Grow through building."
 
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:9333EA,50:312E81,100:080B1A&height=140&section=footer&animation=twinkling" width="100%" alt="footer"/>
 
 </div>
