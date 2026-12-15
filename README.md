@@ -8,6 +8,7 @@
 
 <br/><br/>
 
+
 <a href="https://github.com/sayantanimandal07-pixel?tab=followers"><img src="https://img.shields.io/github/followers/sayantanimandal07-pixel?style=for-the-badge&color=7C3AED&label=FOLLOWERS&logo=github" alt="followers"/></a>
 <a href="https://github.com/sayantanimandal07-pixel?tab=repositories"><img src="https://img.shields.io/badge/PUBLIC_REPOS-13-A78BFA?style=for-the-badge&logo=github" alt="repos"/></a>
 <a href="https://github.com/sayantanimandal07-pixel/RepoPulse"><img src="https://img.shields.io/github/stars/sayantanimandal07-pixel/RepoPulse?style=for-the-badge&color=9333EA&label=REPOPULSE+STARS&logo=starship" alt="stars"/></a>
