@@ -127,6 +127,7 @@ A gamified habit tracker where completing daily habits helps grow a virtual gard
 
 </div>
 
+
 ## 🐍 Contribution Snake
 
 <div align="center">
