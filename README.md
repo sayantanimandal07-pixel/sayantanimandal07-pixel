@@ -1,7 +1,6 @@
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:040615,35:1E1B4B,70:5B21B6,100:0891B2&height=240&section=header&text=Sayantani%20Mandal&fontSize=54&fontColor=F8FAFC&fontAlignY=38&animation=twinkling&desc=%E2%9C%A6%20DATA%20SCIENCE%20%C2%B7%20MACHINE%20LEARNING%20%C2%B7%20FULL-STACK%20BUILDER%20%E2%9C%A6&descAlignY=62&descSize=14" width="100%" />
-
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=900&color=A5F3FC&center=true&vCenter=true&width=720&lines=Hello%2C+Universe!+I'm+Sayantani+%F0%9F%91%A9%F0%9F%8F%BB%E2%80%8D%F0%9F%9A%80;CSE+(Data+Science)+Undergrad+%26+AI%2FML+Explorer;Turning+raw+data+%26+curiosity+into+meaningful+systems;Creator+of+RepoPulse+%C2%B7+Building+one+star+at+a+time+%E2%9C%A8" alt="Typing SVG" />
 </a>
